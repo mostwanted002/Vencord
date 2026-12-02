@@ -6,6 +6,7 @@
 
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
+import { Devs } from "@utils/constants";
 import { React, useState } from "@webpack/common";
 
 import {
@@ -272,7 +273,7 @@ export default definePlugin({
     name: "StreamCodecTuner",
     description: "Force a video codec (VP8/VP9/H264/AV1/H265) and custom min/start/max bitrates for screen streaming instead of Discord's automatic selection.",
     authors: [Devs.mostwanted002],
-    tags: ["Voice", "Utility", "Streaming"],
+    tags: ["Voice", "Utility"],
     settings,
 
     start() {
